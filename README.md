@@ -1,7 +1,6 @@
 # KeyloggerPersist
 
-A Windows C# (.NET Framework 4.x) keylogger lab built for a university security
-presentation. It demonstrates a low-level keyboard hook (`WH_KEYBOARD_LL`),
+A Windows C# (.NET Framework 4.x) keylogger lab. It demonstrates a low-level keyboard hook (`WH_KEYBOARD_LL`),
 scheduled-task persistence, a local-only HTTP endpoint, and a temporary
 Defender exclusion/log-channel demonstration.
 
